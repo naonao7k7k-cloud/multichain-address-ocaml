@@ -1,0 +1,17 @@
+opam-version: "2.0"
+synopsis: "Zero-dependency multi-chain cryptocurrency address format validator"
+description: "Validate EVM, Bitcoin, Solana, TRON, XRP, Stellar, and TON wallet address formats and memo/tag requirements without external dependencies."
+maintainer: ["support@veerswap.com"]
+authors: ["VeerSwap"]
+license: "MIT"
+homepage: "https://veerswap.com/guides/wrong-network"
+bug-reports: "https://github.com/naonao7k7k-cloud/multichain-address-ocaml/issues"
+depends: [
+  "ocaml" {>= "4.14.0"}
+  "dune" {>= "3.0"}
+]
+build: [
+  ["dune" "subst"] {dev}
+  ["dune" "build" "-p" name "-j" jobs "@install" "@runtest" {with-test}]
+]
+dev-repo: "git+https://github.com/naonao7k7k-cloud/multichain-address-ocaml.git"
