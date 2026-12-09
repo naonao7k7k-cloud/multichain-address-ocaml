@@ -1,0 +1,3 @@
+(library
+ (name multichain_address)
+ (public_name multichain_address))
